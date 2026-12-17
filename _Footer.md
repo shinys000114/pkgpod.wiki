@@ -1,0 +1,1 @@
+[pkgpod v1.0.0-rc1](https://github.com/shinys000114/pkgpod/releases/tag/v1.0.0-rc1) · [English](https://github.com/shinys000114/pkgpod/wiki/Home) · [한국어](https://github.com/shinys000114/pkgpod/wiki/Home-ko) · [OpenAPI](https://github.com/shinys000114/pkgpod/blob/v1.0.0-rc1/api/openapi.json) · [Issues](https://github.com/shinys000114/pkgpod/issues)
